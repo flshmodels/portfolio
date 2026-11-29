@@ -36,3 +36,5 @@ All other projects remain available on GitHub.
 
 The Models page also includes a six-state license plate collection and a roadwork message trailer. The plates have a group image and three state close-ups. The trailer is presented through close-ups of the solar rack, winch, wheel, hitch and wiring. Only compressed render images are published; the editable files remain in the private delivery folders.
 
+
+The standalone siren speaker uses three studio photos of the revised housing and mounting hardware. Extra photos for the speaker, plates and roadwork trailer are collapsed under More views. The rejected vehicle-front studies are not part of the website.
