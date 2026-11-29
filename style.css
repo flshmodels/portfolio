@@ -83,6 +83,10 @@ code { font-family: Consolas, "Courier New", monospace; }
 .render-gallery .wide-view { grid-column: 1 / -1; }
 .render-gallery img { display: block; width: 100%; height: auto; }
 .render-gallery figcaption { color: var(--muted); margin-top: 8px; font-size: .875rem; }
+.render-caption { color: var(--muted); margin-top: 10px; font-size: .875rem; }
+.model-writeup { max-width: 780px; margin-block: 28px; color: #ababab; }
+.detail-gallery figure:first-child { grid-column: auto; }
+.plate-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .model-work { padding-bottom: 72px; }
 .model-intro { max-width: 700px; color: var(--muted); margin-bottom: 32px; }
 .model-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
